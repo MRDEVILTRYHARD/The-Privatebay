@@ -1,0 +1,6 @@
+# Custom Error Pages
+ErrorDocument 404 /404.php
+ErrorDocument 403 /403.php
+
+# Disable directory browsing
+Options -Indexes
