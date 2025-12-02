@@ -1,0 +1,344 @@
+/* ======================
+   Tablet/Vertical Screen Stylesheet
+   ====================== */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: #222;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #ccc;
+}
+
+html::-webkit-scrollbar {
+  width: 6px;
+}
+
+html::-webkit-scrollbar-track {
+  background: #1a1a1a;
+}
+
+html::-webkit-scrollbar-thumb {
+  background: #ff6a00;
+  border-radius: 3px;
+}
+
+html::-webkit-scrollbar-thumb:hover {
+  background: #ffa040;
+}
+
+/* ======================
+   Tablet Header
+   ====================== */
+.tablet-header {
+  position: sticky;
+  top: 0;
+  left: 0;
+  right: 0;
+  background: linear-gradient(135deg, #1a1a1a 0%, #222 100%);
+  border-bottom: 3px solid #ff6a00;
+  padding: 16px 0;
+  z-index: 1000;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.tablet-header-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 0 20px;
+}
+
+.tablet-logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #ff6a00;
+  white-space: nowrap;
+  letter-spacing: 1px;
+  flex-shrink: 0;
+}
+
+.tablet-search-wrapper {
+  flex: 1;
+  max-width: 400px;
+  position: relative;
+}
+
+.tablet-search {
+  width: 100%;
+  padding: 10px 36px 10px 16px;
+  font-size: 0.95rem;
+  border: 2px solid #ff6a00;
+  border-radius: 6px;
+  background: #333;
+  color: #ff6a00;
+  outline: none;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.tablet-search:focus {
+  box-shadow: 0 0 12px rgba(255, 106, 0, 0.5);
+  background: #3a3a3a;
+}
+
+.tablet-search::placeholder {
+  color: #ff6a00;
+  opacity: 0.6;
+}
+
+.tablet-search-icon {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  fill: #ff6a00;
+  pointer-events: none;
+}
+
+/* ======================
+   Tablet Content
+   ====================== */
+.tablet-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+/* Welcome Section */
+.tablet-welcome-section {
+  text-align: center;
+  margin-bottom: 50px;
+  padding: 40px 0;
+  animation: slideInDown 0.6s ease-out;
+}
+
+.tablet-welcome-text {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.tablet-welcome-title {
+  margin: 0;
+  font-size: 1.3rem;
+  color: #999;
+  font-weight: 300;
+  margin-bottom: 12px;
+  letter-spacing: 0.5px;
+}
+
+.tablet-app-name {
+  margin: 0;
+  font-size: clamp(2rem, 8vw, 3.5rem);
+  color: #ff6a00;
+  font-weight: 700;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+/* Products Section */
+.tablet-products-section {
+  padding: 20px 0 40px 0;
+}
+
+.tablet-products-title {
+  font-size: 1.5rem;
+  color: #ff6a00;
+  margin: 0 0 30px 0;
+  text-align: center;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.tablet-products-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 24px;
+  padding: 20px 0;
+}
+
+/* Tablet Product Card */
+.tablet-product-card {
+  background: linear-gradient(135deg, #292929 0%, #1f1f1f 100%);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  display: flex;
+  flex-direction: column;
+  border: 1px solid #333;
+  animation: fadeInUp 0.6s ease-out;
+}
+
+.tablet-product-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 24px rgba(255, 106, 0, 0.15);
+  border-color: #ff6a00;
+}
+
+@keyframes slideInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.tablet-product-image {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  background: #1a1a1a;
+  transition: transform 0.3s ease;
+}
+
+.tablet-product-card:hover .tablet-product-image {
+  transform: scale(1.05);
+}
+
+.tablet-product-image-wrapper {
+  position: relative;
+  width: 100%;
+  height: 180px;
+  overflow: hidden;
+  background: #1a1a1a;
+}
+
+.tablet-product-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0.7) 0%, rgba(0, 0, 0, 0.9) 100%);
+  opacity: 0;
+  transition: opacity 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+
+.tablet-product-card:hover .tablet-product-overlay {
+  opacity: 1;
+}
+
+.tablet-product-desc-hover {
+  margin: 0;
+  color: #ddd;
+  font-size: 0.85rem;
+  line-height: 1.5;
+  text-align: center;
+}
+
+.tablet-product-info {
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  gap: 8px;
+}
+
+.tablet-product-name {
+  margin: 0;
+  font-size: 1.05rem;
+  color: #ff6a00;
+  font-weight: 600;
+}
+
+.tablet-product-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-top: 8px;
+  padding-top: 12px;
+  border-top: 1px solid #333;
+}
+
+.tablet-product-price {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #ff6a00;
+}
+
+.tablet-add-to-cart {
+  background: linear-gradient(135deg, #ff6a00 0%, #ff8c00 100%);
+  color: #222;
+  border: none;
+  width: 40px;
+  height: 40px;
+  border-radius: 8px;
+  font-size: 1.2rem;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.tablet-add-to-cart:hover {
+  transform: scale(1.1);
+  box-shadow: 0 4px 12px rgba(255, 106, 0, 0.4);
+}
+
+.tablet-add-to-cart:active {
+  transform: scale(0.95);
+}
+
+/* Responsive adjustments */
+@media (max-width: 900px) {
+  .tablet-products-grid {
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 16px;
+  }
+
+  .tablet-header-content {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .tablet-search-wrapper {
+    max-width: 100%;
+  }
+
+  .tablet-content {
+    padding: 20px 16px;
+  }
+
+  .tablet-welcome-section {
+    margin-bottom: 30px;
+    padding: 20px 0;
+  }
+
+  .tablet-app-name {
+    font-size: clamp(1.5rem, 6vw, 2.5rem);
+  }
+}
+
+@media (max-width: 768px) {
+  /* For very small viewports allow tablet layout to gracefully adapt.
+     Removed `display:none` to avoid blank screens when user agent and
+     viewport size mismatch. */
+}

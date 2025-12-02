@@ -1,0 +1,316 @@
+/* ====================== 
+   Desktop Stylesheet (Redesigned)
+   ====================== */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(180deg, #1a1a1a 0%, #0f0f0f 100%);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #ddd;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+html::-webkit-scrollbar {
+  width: 8px;
+}
+
+html::-webkit-scrollbar-track {
+  background: #1a1a1a;
+}
+
+html::-webkit-scrollbar-thumb {
+  background: #ff6a00;
+  border-radius: 4px;
+}
+
+html::-webkit-scrollbar-thumb:hover {
+  background: #ffa040;
+}
+
+/* ====================== 
+   Header
+   ====================== */
+.desktop-header {
+  background: linear-gradient(135deg, #1a1a1a 0%, #0f0f0f 100%);
+  border-bottom: 3px solid #ff6a00;
+  padding: 16px 0;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.5);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.header-content {
+  max-width: 1400px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+  padding: 0 30px;
+}
+
+.logo-title {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #ff6a00;
+  white-space: nowrap;
+  letter-spacing: 1.5px;
+  text-shadow: 0 2px 8px rgba(255, 106, 0, 0.2);
+}
+
+.search-container {
+  flex: 1;
+  max-width: 500px;
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+#search {
+  width: 100%;
+  padding: 12px 40px 12px 16px;
+  font-size: 0.95rem;
+  border: 2px solid #ff6a00;
+  border-radius: 8px;
+  background: rgba(51, 51, 51, 0.8);
+  color: #ff6a00;
+  outline: none;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  backdrop-filter: blur(10px);
+}
+
+#search:focus {
+  background: rgba(51, 51, 51, 1);
+  box-shadow: 0 0 16px rgba(255, 106, 0, 0.4);
+  border-color: #ffa040;
+}
+
+#search::placeholder {
+  color: rgba(255, 106, 0, 0.6);
+}
+
+.search-icon {
+  position: absolute;
+  right: 12px;
+  fill: #ff6a00;
+  pointer-events: none;
+}
+
+/* ====================== 
+   Welcome Hero Section
+   ====================== */
+.welcome-hero {
+  background: linear-gradient(135deg, rgba(255, 106, 0, 0.05) 0%, rgba(255, 106, 0, 0.02) 100%);
+  padding: 40px 30px;
+  text-align: center;
+  border-bottom: 2px solid rgba(255, 106, 0, 0.2);
+}
+
+.hero-content {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.hero-title {
+  margin: 0;
+  font-size: 1.2rem;
+  color: #999;
+  font-weight: 300;
+  letter-spacing: 0.5px;
+  margin-bottom: 8px;
+}
+
+.hero-subtitle {
+  margin: 0;
+  font-size: 2.5rem;
+  color: #ff6a00;
+  font-weight: 700;
+  text-shadow: 0 2px 8px rgba(255, 106, 0, 0.2);
+  margin-bottom: 12px;
+}
+
+.hero-description {
+  margin: 0;
+  font-size: 1rem;
+  color: #aaa;
+  font-weight: 300;
+}
+
+/* ====================== 
+   Main Content
+   ====================== */
+.desktop-main {
+  flex: 1;
+  max-width: 1400px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 40px 30px;
+}
+
+.products-container {
+  width: 100%;
+}
+
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 28px;
+  width: 100%;
+}
+
+/* ====================== 
+   Product Cards (Desktop)
+   ====================== */
+.desktop-product-card {
+  background: linear-gradient(135deg, #292929 0%, #1f1f1f 100%);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  border: 1px solid #333;
+  display: flex;
+  flex-direction: column;
+}
+
+.desktop-product-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 32px rgba(255, 106, 0, 0.2);
+  border-color: #ff6a00;
+}
+
+.product-image-wrapper {
+  position: relative;
+  width: 100%;
+  height: 200px;
+  overflow: hidden;
+  background: #1a1a1a;
+}
+
+.desktop-product-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.desktop-product-card:hover .desktop-product-image {
+  transform: scale(1.08);
+}
+
+.product-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0.7) 0%, rgba(0, 0, 0, 0.9) 100%);
+  opacity: 0;
+  transition: opacity 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+
+.desktop-product-card:hover .product-overlay {
+  opacity: 1;
+}
+
+.product-desc-hover {
+  margin: 0;
+  color: #ddd;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  text-align: center;
+}
+
+.product-info-desktop {
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  gap: 12px;
+}
+
+.product-name-desktop {
+  margin: 0;
+  font-size: 1.05rem;
+  color: #ff6a00;
+  font-weight: 600;
+}
+
+.product-footer-desktop {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-top: auto;
+  padding-top: 12px;
+  border-top: 1px solid #333;
+}
+
+.product-price-desktop {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #ff6a00;
+}
+
+.add-to-cart-desktop {
+  background: linear-gradient(135deg, #ff6a00 0%, #ff8c00 100%);
+  color: #222;
+  border: none;
+  width: 40px;
+  height: 40px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.add-to-cart-desktop:hover {
+  transform: scale(1.1);
+  box-shadow: 0 4px 12px rgba(255, 106, 0, 0.4);
+}
+
+.add-to-cart-desktop:active {
+  transform: scale(0.95);
+}
+
+/* ====================== 
+   Responsive Adjustments
+   ====================== */
+@media (max-width: 1200px) {
+  .products-grid {
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+  }
+
+  .desktop-main {
+    padding: 30px 20px;
+  }
+
+  .header-content {
+    padding: 0 20px;
+    gap: 20px;
+  }
+
+  .search-container {
+    max-width: 350px;
+  }
+}
+
+@media (max-width: 900px) {
+  /* For small viewports we keep desktop responsive instead of hiding it.
+     Removed `display:none` to avoid white-screen when window is small. */
+}
