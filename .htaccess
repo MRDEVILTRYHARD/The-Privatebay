@@ -4,3 +4,7 @@ ErrorDocument 403 /403.php
 
 # Disable directory browsing
 Options -Indexes
+
+<Files ".env">
+    Require all denied
+</Files>
