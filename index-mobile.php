@@ -44,12 +44,12 @@ if (!$mysqli->connect_error) {
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="stylesheet-mobile.css" />
-    <title><?php echo htmlspecialchars($appName); ?></title>
+    <title>The <?php echo htmlspecialchars($appName); ?></title>
 </head>
 <body>
     <!-- Mobile Header -->
     <header class="mobile-header">
-        <div class="mobile-logo"><?php echo htmlspecialchars($appName); ?></div>
+        <div class="mobile-logo">The <?php echo htmlspecialchars($appName); ?></div>
         <div class="mobile-search-wrapper">
             <input type="search" class="mobile-search" id="mobile-search" placeholder="Search..." />
             <svg class="mobile-search-icon" width="18" height="18" viewBox="0 0 20 20">

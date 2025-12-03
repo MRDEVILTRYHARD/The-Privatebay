@@ -41,13 +41,13 @@ if (!$mysqli->connect_error) {
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="stylesheet-tablet.css" />
-    <title><?php echo htmlspecialchars($appName); ?></title>
+    <title>The <?php echo htmlspecialchars($appName); ?></title>
 </head>
 <body>
     <!-- Tablet Header -->
     <header class="tablet-header">
         <div class="tablet-header-content">
-            <div class="tablet-logo"><?php echo htmlspecialchars($appName); ?></div>
+            <div class="tablet-logo">The <?php echo htmlspecialchars($appName); ?></div>
             <div class="tablet-search-wrapper">
                 <input type="search" class="tablet-search" id="tablet-search" placeholder="Search products..." />
                 <svg class="tablet-search-icon" width="20" height="20" viewBox="0 0 20 20">

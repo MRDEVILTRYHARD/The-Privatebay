@@ -83,13 +83,13 @@ if (!$mysqli->connect_error) {
 </script>
     <meta charset="UTF-8" />
     <link rel="stylesheet" href="stylesheet.css" />
-    <title><?php echo htmlspecialchars($appName); ?></title>
+    <title>The <?php echo htmlspecialchars($appName); ?></title>
 </head>
 <body>
     <!-- Desktop Header -->
     <header class="desktop-header">
         <div class="header-content">
-            <div class="logo-title"><?php echo htmlspecialchars($appName); ?></div>
+            <div class="logo-title">The <?php echo htmlspecialchars($appName); ?></div>
             <div class="search-container">
                 <input type="search" id="search" placeholder="Search products..." />
                 <svg class="search-icon" width="20" height="20" viewBox="0 0 20 20">
